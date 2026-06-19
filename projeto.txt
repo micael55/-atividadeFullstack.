@@ -1,3 +1,7 @@
 -Projeto de Controle de Versões
 Responsável: Micael Messias Ribeiro de Sousa
 Curso: Programador FullStack
+Cronograma:
+- Levantamento de requisitos
+- Desenvolvimento
+- Testes
